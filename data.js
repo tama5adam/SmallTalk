@@ -102,9 +102,9 @@ window.SMALLTALK_SPEAKING = {
     ],
     part2: [
       { task: "Compare the two photographs and say why the people might have chosen to travel in these ways.",
-        photos: [{ alt: "A crowded commuter train at rush hour", src: "" }, { alt: "A person cycling along a quiet country road", src: "" }] },
+        photos: [{ alt: "A crowded commuter train at rush hour", src: "speaking/rush_hour.jpg" }, { alt: "A person cycling along a quiet country road", src: "speaking/cycling_country_road.jpg" }] },
       { task: "Compare the two photographs and say how the people might be feeling in these situations.",
-        photos: [{ alt: "Students revising together in a library", src: "" }, { alt: "A student studying alone at home late at night", src: "" }] }
+        photos: [{ alt: "Students revising together in a library", src: "speaking/students_revising.jpg" }, { alt: "A student studying alone at home late at night", src: "speaking/student_studying.jpg" }] }
     ],
     part3: [
       { task: "Talk about how each idea could encourage more people to use public transport, then decide which two would be most effective.",
