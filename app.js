@@ -233,10 +233,10 @@
     const d = window.SMALLTALK_SPEAKING[level];
     const p1 = pickOne(d.part1), p2 = pickOne(d.part2), p3 = pickOne(d.part3);
     return [
-      ...p1.questions.map((q) => ({ part: 1, prompt: q, seconds: 30 })),
+      ...shuffle(p1.questions).map((q) => ({ part: 1, prompt: q, seconds: 30 })),
       { part: 2, prompt: p2.task, photos: p2.photos, seconds: 60 },
       { part: 3, prompt: p3.task, options: p3.options, seconds: 120 },
-      ...p3.discussion.map((q) => ({ part: 4, prompt: q, seconds: 45 })),
+      ...shuffle(p3.discussion).map((q) => ({ part: 4, prompt: q, seconds: 45 })),
     ].map((s) => ({ ...s, answer: "" }));
   }
 
